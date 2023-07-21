@@ -1,0 +1,8 @@
+<snippet>
+    <content><![CDATA[for (let ${20:i} = 0; ${20:i} < ${1:Things}; ${20:i}++) {
+    $0
+}]]></content>
+    <tabTrigger>for2</tabTrigger>
+    <scope>source.js</scope>
+    <description>for simple version</description>
+</snippet>
